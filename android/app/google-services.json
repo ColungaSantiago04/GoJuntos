@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "251564229611",
+    "project_id": "proyectofinal-31e36",
+    "storage_bucket": "proyectofinal-31e36.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:251564229611:android:c0e02c01b646ca25da8fae",
+        "android_client_info": {
+          "package_name": "com.mycompany.dietasia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZJFLGaOBvdVR2r1gGDFV2urEt5_CE8Y4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
